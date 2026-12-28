@@ -1,0 +1,43 @@
+#EXTM3U x-tvg-url="https://iptvx.one/EPG_NOARCH"
+
+#EXTINF:-1 tvg-id="ParamountComedyRU.ru" tvg-name="Paramount Comedy" group-title="Теория большого взрыва",Paramount Comedy (RU)
+http://hlsstr04.svc.iptv.rt.ru/hls/CH_PARAMOUNTCOMEDY/variant.m3u8
+
+#EXTINF:-1 tvg-id="selecao-filmy" tvg-logo="https://kino-stream.online/logo/SeleCaoTV.png" group-title="GoodGame",SeleCaoTV Фильмы
+http://hls.goodgame.ru/hls/163253.m3u8
+
+#EXTINF:-1 tvg-id="selecao-serialy" tvg-logo="https://kino-stream.online/logo/SeleCaoTV.png" group-title="GoodGame",SeleCaoTV Сериалы
+http://hls.goodgame.ru/hls/157269.m3u8
+
+#EXTINF:-1 tvg-id="movietoper" tvg-logo="https://goodgame.ru/files/avatars/av_1676704_9wc1.jpg" group-title="GoodGame",MovieToper
+http://hls.goodgame.ru/hls/214749.m3u8
+
+#EXTINF:-1 tvg-name="KinoMix" group-title="GoodGame",KinoMix
+http://hls.goodgame.ru/hls/216612.m3u8
+
+#EXTINF:-1 tvg-name="KinoMix2" group-title="GoodGame",KinoMix2
+http://hls.goodgame.ru/hls/220491.m3u8
+
+#EXTINF:-1 tvg-name="DisneyXD" group-title="GoodGame",DisneyXD
+http://hls.goodgame.ru/hls/222530.m3u8
+
+#EXTINF:-1 tvg-name="Видеокассета" group-title="GoodGame",Видеокассета
+http://hls.goodgame.ru/hls/176975.m3u8
+
+#EXTINF:-1 tvg-name="Video24/7" group-title="GoodGame",Video24/7
+http://hls.goodgame.ru/hls/210953.m3u8
+
+#EXTINF:-1 tvg-name="CyberTV1" group-title="GoodGame",CiberTV1
+http://hls.goodgame.ru/hls/214454.m3u8
+
+#EXTINF:-1 tvg-name="Video24/7/2" group-title="GoodGame",Video24/7/2
+http://hls.goodgame.ru/hls/223172.m3u8
+
+#EXTINF:-1 tvg-name="VIVARussia" group-title="Музыкальные",VIVA Russia
+http://hls.goodgame.ru/hls/180805.m3u8
+
+#EXTINF:-1 tvg-name="TMFRus" group-title="Музыкальные",TMFRus
+http://hls.goodgame.ru/hls/201891.m3u8
+
+#EXTINF:-1 tvg-name="FMC" group-title="GoodGame",FMC
+http://hls.goodgame.ru/hls/187741.m3u8
